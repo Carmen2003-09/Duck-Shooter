@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duck Shooter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <div id="game-area">
+      <!-- HEADER -->
+      <header id="game-header">
+        <div id="level-box">Nivel: <span id="level">1</span></div>
+        <h1>Duck Shooter</h1>
+        <div id="score-box">Puntos: <span id="score">0</span></div>
+      </header>
+
+      <!-- Mensajes -->
+      <div id="start-message" class="message show">
+        <h2>Duck Shooter</h2>
+        <p>Apunta bien, dispara a todos los patos y conviértete en el mejor cazador.</p>
+        <button id="start-btn">¡Comenzar!</button>
+      </div>
+
+      <div id="fail-message" class="message">
+       Suerte para la próxima <br>
+        <button id="restart-btn">Reiniciar juego</button>
+      </div>
+
+      <div id="end-message" class="message">
+        ¡Felicidades! Completaste todos los niveles
+      </div>
+
+      <div id="level-message" class="message"></div>
+
+      <!-- FOOTER -->
+      <footer id="game-footer">
+        <div class="footer-info">
+          <span>👤 Creado por: Carmen Trejo</span>
+          <span>⭐ Puntos: <span id="score-footer">0</span></span>
+          <span>🎯 Nivel: <span id="level-footer">1</span></span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Audio -->
+  <audio id="duck-sound" src="assets/sounds/cuak.mp3"></audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
